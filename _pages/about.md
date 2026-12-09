@@ -20,6 +20,11 @@ announcements:
 
 latest_posts:
   enabled: false
+
+service: |
+  - Area Chair, [Workshop on Efficient Spatial Reasoning (ES-Reasoning)](https://sites.google.com/ucsd.edu/efficient-spatial-reasoning) @ ICLR 2026
+  - Area Chair, [GenAI4Health Workshop](https://openreview.net/group?id=NeurIPS.cc/2026/Workshop/GenAI4Health) (Demonstration Paper Track) @ NeurIPS 2026
+  - Reviewer: ICLR, ICML, NeurIPS, MLHC, MLCB, CCN
 ---
 
 <style>@media (min-width: 576px) { .profile { width: 200px !important; } }</style>
