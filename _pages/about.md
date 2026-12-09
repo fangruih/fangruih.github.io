@@ -21,6 +21,10 @@ announcements:
 latest_posts:
   enabled: false
 
+experience: |
+  - Student Researcher, [Google Research](https://research.google), Jun – Sep 2026
+  - Product and Evaluation, [Flowith](https://flowith.io), Dec 2025 – Jan 2026
+
 service: |
   - Area Chair, [Workshop on Efficient Spatial Reasoning (ES-Reasoning)](https://sites.google.com/ucsd.edu/efficient-spatial-reasoning) @ ICLR 2026
   - Area Chair, [GenAI4Health Workshop](https://openreview.net/group?id=NeurIPS.cc/2026/Workshop/GenAI4Health) (Demonstration Paper Track) @ NeurIPS 2026

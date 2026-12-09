@@ -64,6 +64,12 @@ layout: default
       {% include selected_papers.liquid %}
     {% endif %}
 
+    <!-- Experience (local addition) -->
+    {% if page.experience %}
+      <h2>experience</h2>
+      <div class="experience">{{ page.experience | markdownify }}</div>
+    {% endif %}
+
     <!-- Service (local addition) -->
     {% if page.service %}
       <h2>service</h2>
